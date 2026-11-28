@@ -236,6 +236,7 @@ class UM982Client:
             diff_age=gga.diff_age,
             heading_stddev=uni.heading_stddev if uni else None,
             pitch_stddev=uni.pitch_stddev if uni else None,
+            heading_timestamp=uni.timestamp if uni else None,
         )
 
     def get_gga(self) -> Optional[GGAData]:

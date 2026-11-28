@@ -71,6 +71,8 @@ class PositionData:
     heading_stddev: Optional[float] = None  # 方位標準偏差（度）
     pitch_stddev: Optional[float] = None    # ピッチ標準偏差（度）
 
+    heading_timestamp: Optional[float] = None  # HEADINGAのGNSS UTC観測時刻（Unix秒）
+
     @property
     def speed_mps(self) -> Optional[float]:
         """対地速度をm/sで取得"""
